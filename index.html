@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Myntra</title>
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&"
+    />
+  </head>
+  <style>
+    * {
+  margin: 0;
+  padding: 0;
+  font-family: Assistant, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto,
+    Helvetica, Arial, sans-serif;
+    box-sizing: border-box;
+}
+header {
+  display: flex;
+  background-color: #ffffff;
+  height: 80px;
+  justify-content: space-between;
+  align-items:center;
+  border-bottom:1px solid  #b6b1b1;
+}
+.Myntra_home{
+    height: 45px;
+}
+.logo_container{
+    margin-left: 4%;
+}
+
+.nav_bar{
+    display: flex;
+    min-width: 500px;
+    justify-content: space-evenly;
+}
+.nav_bar a{
+    font-size: 14px;
+    letter-spacing: 4px;
+    color:#282c3f;
+    font-weight: 700;
+    text-transform: uppercase;
+    text-decoration: none;
+    padding: 27px 8px;
+    border-bottom: 5px solid #ffffff;
+
+}
+.nav_bar a:hover
+    {
+        border-bottom: 5px solid #d03259;
+
+    }
+.nav_bar a sup{
+    color:#e43661;
+    font-size: 10px;
+}
+.search_bar{
+    height: 40px;
+    min-width: 400px;
+    width: 30%;
+    display: flex;
+    align-items:center;
+}
+.search_icon{
+    box-sizing: content-box ;
+    height: 20px;
+    padding: 10px ;
+    background-color: #f5f5f6;
+    color: #282c3f;
+    font-weight: 300;
+    border-radius: 4px 0 0 4px;
+}
+.search_input{
+    background-color: #f5f5f6;
+    color: #696e79;
+    flex-grow:1;
+    height: 40px;
+    border: 0;
+    border-radius: 0 4px 4px 0;
+}
+.action_bar{
+    margin-right: 4%;
+    display:flex;
+    min-width: 200px;
+    justify-content: space-evenly;
+}
+.action_container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/*Main section*/
+.banner_container{
+    margin:40px 0;
+}
+.banner_image{
+    width: 100%;
+    
+}
+.category_heading{
+    display:inline;
+    color: #3e4152;
+    letter-spacing: .15em;
+    font-size: 1.8em;
+    margin: 50px 0 10px 30px;
+    text-transform: uppercase;
+    max-width: 5em;
+    font-weight: 700;
+}
+.category_items
+{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
+.sale_item{
+    width: 250px;
+}
+.footer_container{
+    padding: 30px 0 40px 0;
+    background-color: #FAFBFC;
+    display: flex;
+    justify-content: space-evenly;
+}
+.footer_column{
+    display: flex;
+    flex-direction: column;
+}
+.footer_column h3{
+    color:#282c3f;
+    font-size: 14px;
+    margin-bottom: 25px ;
+}
+.footer_column a{
+    color: #696b79;
+    font-size: 15px;
+    text-decoration: none;
+    padding-bottom: 5px;
+}
+.copyright{
+    color: #94969f;
+   text-align: end;
+   padding: 15px;
+}
+  </style>
+  <body>
+    <header>
+      <div class="logo_container">
+        <a href="#"><img class="Myntra_home" src="Myntra logo.png" alt="" /></a>
+      </div>
+      <nav class="nav_bar">
+        <a href="https://www.myntra.com/shop/men">Men</a>
+        <a href="https://www.myntra.com/shop/women">Women</a>
+        <a href="https://www.myntra.com/shop/kids">Kids</a>
+        <a href="https://www.myntra.com/shop/home-living">Home & Living</a>
+        <a href="https://www.myntra.com/personal-care">Beauty</a>
+        <a href="https://www.myntra.com/studio/home">Studio<sup>New</sup></a>
+      </nav>
+      <div class="search_bar">
+        <span class="material-symbols-outlined search_icon">search</span>
+        <input
+          placeholder="Search for products, brands and more"
+          class="search_bar"
+          type="text"
+        />
+      </div>
+      <div class="action_bar">
+        <div class="action_container">
+          <span class="material-symbols-outlined action_icon"> person </span>
+          <span class="action_name">Profile</span>
+        </div>
+        <div class="action_container">
+          <span class="material-symbols-outlined"> favorite </span>
+          <span class="action_name">Wishlist</span>
+        </div>
+        <div class="action_container">
+          <span class="material-symbols-outlined">
+shopping_bag
+</span>
+          <span class="action_name">Bag</span>
+        </div>
+      </div>
+    </header>
+    <main>
+      <div class="banner_container"><img class="banner_image" src="banner.jpg" alt="Main Banner"></div>
+      <div class="category_heading" ><p>MEDAL WORTHY BRANDS TO BAG</p> </div>
+      <div class="category_items">
+        <a href="https://www.myntra.com/boohooman?rawQuery=boohooman&rf=Discount%20Range%3A40.0_100.0_40.0%20TO%20100.0&sort=recommended"><img class="sale_item" src="Offers/1.png" alt=""></a>
+        <a href="https://www.myntra.com/calvin-klein?f=Gender%3Amen%2Cmen%20women&rf=Discount%20Range%3A10.0_100.0_10.0%20TO%20100.0"><img class="sale_item" src="Offers/2.png" alt=""></a>
+        <a href="https://www.myntra.com/men-footwear?f=Brand%3AALDO&rf=Discount%20Range%3A40.0_100.0_40.0%20TO%20100.0"><img class="sale_item" src="Offers/3.png" alt=""></a>
+        <a href="https://www.myntra.com/the-collective?f=Gender%3Amen%2Cmen%20women&rawQuery=the%20collective&rf=Discount%20Range%3A10.0_100.0_10.0%20TO%20100.0&sort=recommended"><img class="sale_item" src="Offers/4.png" alt=""></a>
+        <a href="https://www.myntra.com/apparel?f=Brand%3ANautica%3A%3ACategories%3AJeans%2CShirts%2CShorts%2CTrack%20Pants%2CTrousers%2CTshirts%3A%3AGender%3Amen%2Cmen%20women&rf=Discount%20Range%3A50.0_100.0_50.0%20TO%20100.0&sort=discount"><img class="sale_item" src="Offers/5.png" alt=""></a>
+        <a href="https://www.myntra.com/women-footwear?f=Brand%3ABoohoo%2CDOROTHY%20PERKINS&rf=Discount%20Range%3A30.0_100.0_30.0%20TO%20100.0"><img class="sale_item" src="Offers/6.png" alt=""></a>
+        <a href="https://www.myntra.com/beverly-hills-polo-club?f=Gender%3Amen%2Cmen%20women&rf=Discount%20Range%3A40.0_100.0_40.0%20TO%20100.0"><img class="sale_item" src="Offers/7.png" alt=""></a>
+        <a href="#"><img class="sale_item" src="Offers/8.png" alt=""></a>
+        <a href="#"><img class="sale_item" src="Offers/9.png" alt=""></a>
+        <a href="#"><img class="sale_item" src="Offers/10.png" alt=""></a>
+        <a href="https://www.myntra.com/women-footwear?f=Brand%3AMANGO&rf=Discount%20Range%3A10.0_60.0_10.0%20TO%2060.0"><img class="sale_item" src="Offers/11.png" alt=""></a>
+        <a href="https://www.myntra.com/mango-man?rawQuery=mango%20man&rf=Discount%20Range%3A30.0_100.0_30.0%20TO%20100.0"><img class="sale_item" src="Offers/12.png" alt=""></a>
+      </div>
+      <div class="category_heading" ><p>SHOP BY CATEGORY</p> </div>
+      <div class="category_items">
+        <a href="https://www.myntra.com/plus-size-all?f=Gender%3Amen%20women%2Cwomen&rf=Discount%20Range%3A50.0_100.0_50.0%20TO%20100.0&sort=new"><img class="sale_item" src="categories/1.jpg" alt=""></a>
+        <a href="https://www.myntra.com/home-furnishing-menu?plaEnabled=false&rf=Discount%20Range%3A40.0_100.0_40.0%20TO%20100.0"><img class="sale_item" src="categories/2.jpg" alt=""></a>
+        <a href="https://www.myntra.com/loungewear?f=Gender%3Amen%20women%2Cwomen&plaEnabled=false&rf=Discount%20Range%3A30.0_100.0_30.0%20TO%20100.0"><img class="sale_item" src="categories/3.jpg" alt=""></a>
+        <a href="https://www.myntra.com/footwear?f=Gender%3Amen%2Cmen%20women&plaEnabled=false&rf=Discount%20Range%3A40.0_100.0_40.0%20TO%20100.0"><img class="sale_item" src="categories/4.jpg" alt=""></a>
+        <a href="https://www.myntra.com/women-jewellery?rf=Discount%20Range%3A10.0_100.0_10.0%20TO%20100.0"><img class="sale_item" src="categories/5.jpg" alt=""></a>
+        <a href="https://www.myntra.com/men-ethnic-wear?plaEnabled=false&rf=Discount%20Range%3A50.0_100.0_50.0%20TO%20100.0"><img class="sale_item" src="categories/6.jpg" alt=""></a>
+        <a href="https://www.myntra.com/eyewear?f=Gender%3Amen%20women%2Cwomen&rf=Discount%20Range%3A10.0_100.0_10.0%20TO%20100.0"><img class="sale_item" src="categories/7.jpg" alt=""></a>
+        <a href="https://www.myntra.com/handbags-and-bags?f=Categories%3AClutches%2CHandbags%2CWallets%3A%3AGender%3Amen%20women%2Cwomen&plaEnabled=false&rf=Discount%20Range%3A40.0_100.0_40.0%20TO%20100.0"><img class="sale_item" src="categories/8.jpg" alt=""></a>
+        <a href="https://www.myntra.com/men-innerwear?rf=Discount%20Range%3A10.0_100.0_10.0%20TO%20100.0"><img class="sale_item" src="categories/9.jpg" alt=""></a>
+        <a href="https://www.myntra.com/womens-western-wear?f=Categories%3ABlazers%2CCoats%2CJumpsuit%2CShrug%2CTrousers%2CWaistcoat&plaEnabled=false&rf=Discount%20Range%3A40.0_100.0_40.0%20TO%20100.0"><img class="sale_item" src="categories/10.jpg" alt=""></a>
+        
+      </div>
+    </main>
+    <footer>
+
+      <div class="footer_container">
+         <div class="footer_column">
+          <h3>ONLINE SHOPPING</h3>
+          <a href="">Men</a>
+         <a href="">Women</a>
+         <a href="">Kids</a>
+         <a href="">Home & Living</a>
+         <a href="">Beauty</a>
+         <a href="">Gift Card</a>
+         <a href="">Myntra Insider</a>
+         </div>
+      </div>
+
+      <div class="footer_column">
+          <h3>ONLINE SHOPPING</h3>
+         <a href="https://www.myntra.com/shop/men">Men</a>
+        <a href="https://www.myntra.com/shop/women">Women</a>
+        <a href="https://www.myntra.com/shop/kids">Kids</a>
+        <a href="https://www.myntra.com/shop/home-living">Home & Living</a>
+        <a href="https://www.myntra.com/personal-care">Beauty</a>
+         <a href="">Gift Card</a>
+         <a href="">Myntra Insider</a>
+         </div>
+      </div>
+
+      <div class="footer_column">
+          <h3>ONLINE SHOPPING</h3>
+          <a href="">Men</a>
+         <a href="">Women</a>
+         <a href="">Kids</a>
+         <a href="">Home & Living</a>
+         <a href="">Beauty</a>
+         <a href="">Gift Card</a>
+         <a href="">Myntra Insider</a>
+         </div>
+      </div>
+
+      <hr> 
+      <div class="copyright">
+        © 2025 www.myntra.com. All rights reserved.
+      </div>
+    </footer>
+  </body>
+</html>
